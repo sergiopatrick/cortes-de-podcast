@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv/bin/python:*)",
+      "Bash(bin/ffmpeg:*)",
+      "Bash(bin/ffprobe:*)",
+      "Bash(./ferramentas/rotina_diaria.sh)",
+      "Bash(ferramentas/rotina_diaria.sh)",
+      "Bash(node render/artes.mjs:*)"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+mediapipe
+mlx-whisper==0.4.3
+numpy
+opencv-python-headless
+pillow
+pytest
+pyyaml
+yt-dlp

@@ -1,0 +1,17 @@
+.venv/
+node_modules/
+bin/
+modelos/
+episodios/
+.trabalho/
+__pycache__/
+.pytest_cache/
+canais/teste/agenda.csv
+canais/*/onboarding/direcao-*/
+*.pyc
+.DS_Store
+
+# arquivos temporários de render (trazem caminhos da máquina)
+**/lote/
+**/lote-*/
+radar/

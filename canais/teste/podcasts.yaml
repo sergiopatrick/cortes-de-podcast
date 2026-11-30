@@ -1,0 +1,7 @@
+podcasts:
+- nome: Documentário Teste
+  autorizacao: por escrito
+  comprovante: vídeo próprio de teste
+  credito: Corte do Documentário Teste
+  link_obrigatorio: false
+  divisao_de_receita: nenhuma

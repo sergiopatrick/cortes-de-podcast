@@ -1,0 +1,26 @@
+{
+  "name": "cortes-podcast",
+  "version": "0.1.0",
+  "description": "Cortes de podcast para o YouTube com o Claude, do radar ao piloto automático",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@fontsource/anton": "^5.3.0",
+    "@fontsource/archivo-black": "^5.3.0",
+    "@fontsource/bebas-neue": "^5.3.0",
+    "@fontsource/chakra-petch": "^5.3.0",
+    "@fontsource/fraunces": "^5.3.0",
+    "@fontsource/inter": "^5.3.0",
+    "@fontsource/jetbrains-mono": "^5.3.0",
+    "@fontsource/manrope": "^5.3.0",
+    "@fontsource/noto-color-emoji": "^5.3.2",
+    "@fontsource/poppins": "^5.3.0",
+    "@fontsource/rubik": "^5.3.0",
+    "@fontsource/space-grotesk": "^5.3.0",
+    "@iconify-json/noto": "^1.2.10",
+    "@tabler/icons": "^3.53.0",
+    "puppeteer-core": "^23.11.1",
+    "simple-icons": "^16.39.0"
+  }
+}

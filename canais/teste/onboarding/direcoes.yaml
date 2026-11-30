@@ -1,0 +1,17 @@
+base:
+  canal: {nome: Canal Teste, arroba: "@canalteste", idioma: pt-BR, nicho: conversas longas}
+  tom: {descricao: direto e curioso, palavras_proibidas: [chocante, inacreditável]}
+direcoes:
+  A:
+    nome: Noite e ouro
+    cores: {fundo: "#111114", texto: "#F6F4EF", destaque: "#E8B04A", suave: "#B8B4AC"}
+    fontes: {titulo: {familia: Inter, peso: 800}, texto: {familia: Inter, peso: 500}}
+  B:
+    nome: Editorial
+    cores: {fundo: "#17120F", texto: "#FBF6EE", destaque: "#FF7A59", suave: "#C9BFB2"}
+    fontes: {titulo: {familia: Fraunces, peso: 700}, texto: {familia: Manrope, peso: 500}}
+  C:
+    nome: Clara
+    cores: {fundo: "#F4F1EA", texto: "#141414", destaque: "#2F5BEA", suave: "#4A4A4A"}
+    fontes: {titulo: {familia: Manrope, peso: 800}, texto: {familia: Manrope, peso: 600}}
+    legenda: {altura: 0.64, palavras: 3, caixa_alta: true, tamanho: 76}

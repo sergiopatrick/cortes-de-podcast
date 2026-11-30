@@ -1,0 +1,10 @@
+canal:
+  nome: Canal Teste
+  arroba: '@canalteste'
+  idioma: pt-BR
+  nicho: conversas longas
+direcao: A
+thumb:
+  estilo: manchete
+  destaque: '#FFD400'
+  alerta: '#E8322B'
